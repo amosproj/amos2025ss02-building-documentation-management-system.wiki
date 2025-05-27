@@ -1,4 +1,4 @@
-# Build & Development Guide
+# Build & Deploy Guide
 
 This project includes a **C# backend** (OpenAPI-based), an **Angular frontend**, and uses **Ollama**, **Apache Tika**, and **PostgreSQL** for various services. The development and deployment environments are fully containerized using Docker.
 
@@ -7,8 +7,6 @@ This project includes a **C# backend** (OpenAPI-based), an **Angular frontend**,
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
 - [GitHub CLI (optional)](https://cli.github.com/) (GitHub Workflows)
-
-No additional dependencies are required outside the containers.
 
 ---
 
