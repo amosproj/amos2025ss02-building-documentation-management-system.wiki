@@ -55,7 +55,7 @@ The Bit&Beam project is an intelligent document management system designed for b
 
 
 ## 4. Data Model
-The data model is defined using C# classes in the [backend/BUILD.ING/Models/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/backend/BUILD.ING/Models/) directory.
+The data model is defined using C# classes in the [backend/BUILD.ING/Models/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/backend/src/Models/) directory.
 Key entities include:
 
 * User: System users information.
@@ -89,3 +89,15 @@ See [Coding_Guidelines.md](https://github.com/amosproj/amos2025ss02-building-doc
 Docker Compose is used for orchestrating services. See [docker-compose.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose.yml) and [docker-compose-prod.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose-prod.yml)
 
 GitHub Actions workflows for linting and CI/CD. See [.github/workflows/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/.github/workflows/)
+
+## 8. Points to Note
+
+- **Tika Output Preprocessing**:  
+  Apache Tika’s raw output is too noisy for LLMs in Ollama and significantly increases token count.  
+  Therefore, Tika output must be converted into clean, flat text before being passed to the LLM.
+
+- **Model Selection**:  
+  The **Gemma 3:4B** model provided the best trade-off between runtime and accuracy for both CPU-based and GPU-based hosting servers, among all major multilingual models available in the Ollama repository to date.
+
+- **Ollama Configuration**:  
+  Ollama LLM model configurations can be set through environment variables in the Docker Compose file for Ollama.
