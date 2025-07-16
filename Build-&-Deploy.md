@@ -1,3 +1,4 @@
+
 # Build & Deploy Guide
 
 This project includes a **C# backend** (OpenAPI-based), an **Angular frontend**, and uses **Ollama**, **Apache Tika**, and **PostgreSQL** for various services. The development and deployment environments are fully containerized using Docker.
@@ -52,3 +53,5 @@ This project includes a **GitHub Actions** pipeline for automated builds and dep
 ### Workflow File
 
 See `.github/workflows/docker-ci.yml` for the CI/CD definition.
+
+<img width="1920" height="1080" alt="Screenshot 2025-07-16 115923" src="https://github.com/user-attachments/assets/c8920e7f-7850-4dcf-b89e-04b0fe51f4ab" />
