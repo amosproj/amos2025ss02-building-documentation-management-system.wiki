@@ -1,3 +1,4 @@
+
 # Technical Design Documentation
 
 ## 1. Project Overview
@@ -56,3 +57,7 @@ See [Coding_Guidelines.md](https://github.com/amosproj/amos2025ss02-building-doc
 Docker Compose is used for orchestrating services. See [docker-compose.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose.yml) and [docker-compose-prod.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose-prod.yml)
 
 GitHub Actions workflows for linting and CI/CD. See [.github/workflows/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/.github/workflows/)
+
+<img width="1920" height="1080" alt="Screenshot 2025-07-16 115715" src="https://github.com/user-attachments/assets/36992bf7-c023-4253-a146-25819a1eec88" />
+<img width="1920" height="1080" alt="Screenshot 2025-07-16 115721" src="https://github.com/user-attachments/assets/5fca14b7-c6e1-4fe5-85d6-5dc1a252243c" />
+<img width="1920" height="1080" alt="Screenshot 2025-07-16 115729" src="https://github.com/user-attachments/assets/06058683-e1db-4bd0-a9e9-a179d4833f39" />
