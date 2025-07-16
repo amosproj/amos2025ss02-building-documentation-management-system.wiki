@@ -29,7 +29,6 @@ Bit&Beam is an intelligent document management system for building-related data.
 ### Query Documents from API
 
 1.  Use API endpoints (following OpenAPI standards) to interact with Documents.
-2.  ...
 
 
 ## Contact
