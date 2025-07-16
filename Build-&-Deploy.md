@@ -54,7 +54,7 @@ This will:
 - Launch Apache Tika (document parsing)
 - Set up a PostgreSQL database instance
 
-### 2. Accessing Local Services
+### Accessing Local Services
 
 - **Frontend**: http://localhost:8080
 - **Backend API**: http://localhost:5001
