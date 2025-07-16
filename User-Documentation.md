@@ -13,7 +13,11 @@ Bit&Beam is an intelligent document management system for building-related data.
 
 1.  **Access the Web UI:** Open your browser and go to [amos.b-iq.net](http://amos.b-iq.net/).
 2.  **Login:** Use your organization-specific credentials to log in.
-3.  ...
+3.  **Add Building:** Use Add Building button to add a building and relevant information
+4.  **Upload Document:** Use Upload button to upload a document
+5.  **Add Category & Building:** Using the AI system category would be auto detected. User can change the category if necessary and also add a relevant       building from the dropdown menu.
+6.  **Summary:** General information about the app can be also found using the AI chatbot on the upload page
+7.  **Document View:** Clicking on a specific document user can view a particular document, edit, delete, or download as necessary from the page. A relevant summary also can be found using the chatbot
 
 ## Using the System
 ### Uploading Documents
