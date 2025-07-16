@@ -13,17 +13,39 @@ This project includes a **C# backend** (OpenAPI-based), an **Angular frontend**,
 
 ## Getting Started Locally
 
-### 1. Build & Start All Services
+### Project Setup and Deployment Guide
 
+1. **Frontend-Backend Communication**  
+   - Build OpenAPI client Docker container and run it to set up the OpenAPI SDK in the frontend directory.  
+   - Run the following commands:
+     ```bash
+     cd BitAndBeam
+     docker compose build openapi-client
+     docker compose up openapi-client
+     ```
+   - This sets up the `api` directory in `BitAndBeam/frontend/src`. The created functions should be used to make API calls to the backend from the frontend code.
 
-<img width="1920" height="1080" alt="Screenshot 2025-07-16 115923" src="https://github.com/user-attachments/assets/c8920e7f-7850-4dcf-b89e-04b0fe51f4ab" />
+2. **Project Build**  
+   - To build and run the entire project:
+     ```bash
+     cd BitAndBeam
+     docker compose build
+     docker compose up
+     ```
 
+3. **Access the Services**  
+   - Frontend: [http://localhost:8080](http://localhost:8080)  
+   - Backend API: [http://localhost:5001](http://localhost:5001)  
+   - Swagger API docs: [http://localhost:5001/swagger](http://localhost:5001/swagger)
 
-From the `/BitAndBeam` directory, run:
+4. **Production Deployment**  
+   - Production deployment is automated through a GitHub workflow using `docker-compose-prod.yml`.  
+   - The accessible links for the deployed services are available in the `README`.
 
-```bash
-docker-compose up --build
-```
+5. **Ollama Configuration**  
+   - Ollama can be configured using the `Dockerfile` and `entrypoint.sh` script in the `ollama` directory.  
+   - Use `docker-compose-prod-ollama.yml` or `docker-compose-prod-ollama-gpu.yml` for deployment.  
+   - Changes are automatically deployed to the Ollama server via GitHub workflows.
 
 This will:
 - Build and run the C# backend
@@ -38,7 +60,7 @@ This will:
 - **Backend API**: http://localhost:5001
 - **PostgreSQL**: localhost:5432 (credentials in `.env` or `docker-compose.yml`)
 - **Tika Server**: http://localhost:9998
-- **Ollama**: http://localhost:11434
+- **Ollama**: http://localhost:11434 or remote server link
 
 ---
 
