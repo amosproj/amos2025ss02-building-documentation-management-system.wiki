@@ -4,8 +4,40 @@
 ## 1. Project Overview
 The Bit&Beam project is an intelligent document management system designed for building-related data. It aims to streamline document workflows using automated classification, metadata extraction, and intelligent search capabilities. The system supports multi-tenancy, ensuring data segregation and access control based on organizations.
 
-## 2. Architecture
-The project follows a modular structure, consisting of frontend, backend, and several services for specific tasks.
+## 2. System Architecture and CI/CD Overview
+
+<img width="1920" height="1080" alt="Screenshot 2025-07-16 115715" src="https://github.com/user-attachments/assets/36992bf7-c023-4253-a146-25819a1eec88" />
+
+- **Session Management**:  
+  Session tokens for both frontend and backend expire in 1 hour if not logged out.
+
+- **Document Uploads**:  
+  Uploaded documents can be PDFs or images.
+
+- **Swagger UI**:  
+  Available only in the development environment.
+
+- **Service Deployment**:  
+  Backend, frontend, Postgres, and Tika services are deployed using Docker Compose files in both development and production environments (separate compose files for each).
+
+- **Production Access Control**:  
+  Only the backend and frontend are accessible externally in production. Other services are accessible only internally by the backend via the Docker network.
+
+- **Document Storage**:  
+  Documents are stored in a dedicated Docker volume. Metadata (document/building details and links) is stored in a SQL database.
+
+- **Ollama Deployment**:  
+  The Ollama container (with LLM) is deployed separately to the production server using a different Docker Compose file.  
+  Separate Compose files are available for CPU-based and GPU-based servers.  
+  The Ollama service is externally accessible.
+
+- **GitHub Workflows**:  
+  - Deploy containers to the production server on push to `main`  
+  - Deploy Ollama container on changes in Ollama configuration pushed to `main`  
+  - Run backend and frontend linting checks on push to `main` or PR to `main`  
+  - Run OpenAPI SDK generation on push to `main` or PR to `main`  
+  - **Note**: Linting and OpenAPI SDK generation workflows must pass for PRs to be merged into `main`, unless explicitly overridden
+
 
 ## 3. Key Components
 * Frontend: Angular-based UI for user interaction.
@@ -57,7 +89,3 @@ See [Coding_Guidelines.md](https://github.com/amosproj/amos2025ss02-building-doc
 Docker Compose is used for orchestrating services. See [docker-compose.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose.yml) and [docker-compose-prod.yml](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/docker-compose-prod.yml)
 
 GitHub Actions workflows for linting and CI/CD. See [.github/workflows/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/.github/workflows/)
-
-<img width="1920" height="1080" alt="Screenshot 2025-07-16 115715" src="https://github.com/user-attachments/assets/36992bf7-c023-4253-a146-25819a1eec88" />
-<img width="1920" height="1080" alt="Screenshot 2025-07-16 115721" src="https://github.com/user-attachments/assets/5fca14b7-c6e1-4fe5-85d6-5dc1a252243c" />
-<img width="1920" height="1080" alt="Screenshot 2025-07-16 115729" src="https://github.com/user-attachments/assets/06058683-e1db-4bd0-a9e9-a179d4833f39" />
