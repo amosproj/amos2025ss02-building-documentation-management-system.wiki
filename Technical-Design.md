@@ -55,7 +55,7 @@ The Bit&Beam project is an intelligent document management system designed for b
 
 
 ## 4. Data Model
-The data model is defined using C# classes in the [backend/BUILD.ING/Models/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/backend/src/Models/) directory.
+The data model is defined using C# classes in the [backend/src/Models/](https://github.com/amosproj/amos2025ss02-building-documentation-management-system/blob/main/BitAndBeam/backend/src/Models/) directory.
 Key entities include:
 
 * User: System users information.
